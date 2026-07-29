@@ -1,0 +1,31 @@
+{
+  "name": "forgetdee",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "tsc -b && vite build",
+    "test:fl": "npx --yes tsx scripts/assert-frontload.ts",
+    "test:macros": "npx --yes tsx scripts/assert-macros.ts",
+    "test:protocols": "npx --yes tsx scripts/assert-protocols.ts",
+    "test:coverage": "npx --yes tsx scripts/assert-coverage.ts",
+    "test:refeed": "npx --yes tsx scripts/assert-refeed.ts",
+    "test": "npm run test:fl && npm run test:macros && npm run test:protocols && npm run test:coverage && npm run test:refeed",
+    "lint": "oxlint",
+    "preview": "vite preview --host 0.0.0.0 --port 5173"
+  },
+  "dependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.2",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "oxlint": "^1.71.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.1.1"
+  }
+}
